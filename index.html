@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athenia Global Holdings — One‑File Site</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ====== Luxury Minimal Theme (One-File) ====== */
+:root{--blue:#004E89;--violet:#7B6CF6;--rose:#E4A0B7;--pearl:#F5F5F7;--ink:#0E0E11}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--pearl);color:var(--ink)}
+.wrapper{max-width:1200px;margin:0 auto;padding:24px}
+.center{text-align:center}
+.kicker{font:700 .8rem/1 Montserrat,system-ui;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.title{font:800 clamp(36px,6vw,64px)/1.08 Montserrat,system-ui;margin:.25rem 0 .5rem}
+.sub{font:400 1.15rem/1.6 Lora,serif;opacity:.9;margin:0 auto 1rem;max-width:900px}
+.section{padding:40px 0}
+.hero{padding:96px 0;background:linear-gradient(180deg,#fff,rgba(228,160,183,.18))}
+.hero .content{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:10px}
+.btn{display:inline-block;border:1px solid var(--blue);padding:12px 18px;border-radius:999px;text-decoration:none;color:var(--ink);
+     font:700 .95rem/1 Montserrat,system-ui;transition:.2s; cursor:pointer; background:#fff}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.btn.filled{background:linear-gradient(135deg,var(--rose),var(--violet));border-color:transparent;color:#fff;
+           box-shadow:0 12px 28px rgba(123,108,246,.20),0 6px 14px rgba(228,160,183,.18)}
+.btn.outline{background:#fff}
+nav[aria-label="Primary"]{display:flex;gap:8px;flex-wrap:wrap}
+h2,h3{font-family:Montserrat,system-ui;font-weight:800;margin:.25rem 0 .5rem}
+.card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:18px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.output{background:#FAFAFC;border:1px dashed rgba(0,0,0,.12);border-radius:12px;padding:14px;min-height:120px;white-space:pre-wrap}
+.small{font-size:.92rem;opacity:.85}
+.footer{padding:24px 0}
+
+/* Email Tracker (lightweight) */
+.et-layout{display:grid;grid-template-columns:280px 1fr 1.1fr;gap:18px}
+@media(max-width:1200px){.et-layout{grid-template-columns:1fr} .et-side,.et-list{order:2} .et-preview{order:3} }
+.et-card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:14px}
+.et-side .client{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed rgba(0,0,0,.1);padding:8px 0}
+.et-list .email{border-bottom:1px dashed rgba(0,0,0,.1);padding:10px 0;cursor:pointer}
+.et-list .email:hover{background:rgba(123,108,246,.06)}
+.et-preview pre{white-space:pre-wrap}
+.et-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.et-badge{display:inline-block;padding:6px 10px;border:1px solid rgba(0,0,0,.08);border-radius:999px;background:#fff;margin-right:6px}
+
+/* Anchored sections */
+nav a[href^="#"]{border-color:transparent}
+section.anchor{scroll-margin-top:80px}
+</style>
+</head>
+<body>
+
+<header class="wrapper" aria-label="Header">
+  <div style="display:flex;align-items:center;gap:12px;justify-content:space-between;">
+    <div style="display:flex;align-items:center;gap:12px">
+      <a href="#top" class="badge" aria-label="Athenia Home"></a>
+      <strong style="font-family:Montserrat, sans-serif;letter-spacing:.06em;color:#0E0E11">ATHENIA GLOBAL HOLDINGS</strong>
+    </div>
+    <nav aria-label="Primary">
+      <a class="btn" href="#sales">Sales</a>
+      <a class="btn" href="#athenax">AthenaX</a>
+      <a class="btn" href="#evoke">Evoke</a>
+      <a class="btn" href="#mstrust">Microsoft Trust</a>
+      <a class="btn" href="#studio">Studio</a>
+      <a class="btn" href="#email">Email Tracker</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="content wrapper center">
+      <div class="kicker">Sovereign Innovator</div>
+      <h1 class="title">Feminine Intelligence. Corporate Power. Future‑Proof Governance.</h1>
+      <p class="sub">Athenia unites executive governance tools, founder elevation, narrative strategy, and enterprise trust controls—delivered in a luxury‑minimal system.</p>
+
+      <div class="cta">
+        <a class="btn filled" href="#sales">View Pricing</a>
+        <a class="btn outline" href="#demos">Launch Full Demos</a>
+      </div>
+
+      <!-- Bold demo buttons (Style A) -->
+      <div class="cta" style="margin-top:18px" id="demos">
+        <a class="btn filled" data-open="#athenax">AthenaX Demo</a>
+        <a class="btn filled" data-open="#evoke">Evoke Demo</a>
+        <a class="btn filled" data-open="#mstrust">Microsoft Trust Demo</a>
+        <a class="btn filled" data-open="#studio">Studio Demo</a>
+      </div>
+
+      <!-- Scenario shortcuts -->
+      <div class="cta" style="margin-top:10px">
+        <a class="btn outline" data-seed="Digital Sovereignty — EU Banking: In‑region storage, lawful access boundaries, localized key management, quarterly validation." data-open="#mstrust">Scenario: EU Banking Sovereignty</a>
+        <a class="btn outline" data-seed="Responsible AI Narrative: Executive letter, benchmarks, stakeholder convening, case study, standard draft." data-open="#evoke">Scenario: Responsible AI Narrative</a>
+        <a class="btn outline" data-seed="AI Customer Support — Safety Playbook: triage guardrails, HITL thresholds, audit hooks, rollback plan." data-open="#athenax">Scenario: AI Support Safety</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SALES -->
+  <section class="wrapper center section anchor" id="sales">
+    <div class="kicker">Pricing</div>
+    <h1 class="title">Own the Future. Deploy in Minutes.</h1>
+    <p class="sub">Try the demos first — then unlock white‑label rights and pro features.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Creator</h3>
+        <p class="small">Single brand • Email Tracker • Studio • Scenario presets</p>
+        <h2>$39</h2>
+        <div class="cta">
+          <a class="btn outline" data-open="#studio">Try Demo</a>
+          <a class="btn filled" href="#" id="buyCreator">Buy</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Pro Team</h3>
+        <p class="small">All suites • White‑label • Priority support</p>
+        <h2>$199</h2>
+        <div class="cta">
+          <a class="btn outline" data-open="#athenax">Try Demo</a>
+          <a class="btn filled" href="#" id="buyPro">Buy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATHENAX TOOLS -->
+  <section class="wrapper section anchor" id="athenax">
+    <div class="kicker">AthenaX Labs</div>
+    <h1 class="title">Strategy & Execution</h1>
+    <div class="grid">
+      <div class="card tool">
+        <h3>AI Support Safety Playbook</h3>
+        <input id="naTheme" placeholder="Use case (e.g., Support Safety)" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="document.getElementById('axOut').textContent='Guardrails, HITL, audit hooks, rollback plan — generated.'">Generate</button></div>
+        <div class="output" id="axOut"></div>
+      </div>
+      <div class="card tool">
+        <h3>Execution KPIs</h3>
+        <input id="naAudience" placeholder="Audience (e.g., Ops Leaders)" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="document.getElementById('axKPI').textContent='KPIs: time‑to‑resolution, escalation %, model drift alerts.'">Generate</button></div>
+        <div class="output" id="axKPI"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVOKE TOOLS -->
+  <section class="wrapper section anchor" id="evoke">
+    <div class="kicker">Evoke Media</div>
+    <h1 class="title">Narrative & Reputation Tools</h1>
+    <div class="grid">
+      <div class="card tool">
+        <h3>Narrative Arc</h3>
+        <input id="repTopic" placeholder="Topic (e.g., Responsible AI Narrative)" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="EV.genArc()">Generate</button></div>
+        <div class="output" id="evArc"></div>
+      </div>
+      <div class="card tool">
+        <h3>Reputation Angle</h3>
+        <textarea id="msgSample" placeholder="Paste draft message..." style="width:100%;min-height:100px;border-radius:10px;border:1px solid #ddd"></textarea>
+        <div class="cta"><button class="btn filled" onclick="EV.genReputation()">Score & Improve</button></div>
+        <div class="output" id="evRep"></div>
+      </div>
+      <div class="card tool">
+        <h3>30‑Day Plan</h3>
+        <div class="cta"><button class="btn filled" onclick="EV.genPlan()">Generate Plan</button></div>
+        <div class="output" id="evPlan"></div>
+      </div>
+      <div class="card tool">
+        <h3>Harmony Index</h3>
+        <div class="cta"><button class="btn filled" onclick="EV.genHarmony()">Analyze</button></div>
+        <div class="output" id="evHarmony"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MICROSOFT TRUST -->
+  <section class="wrapper section anchor" id="mstrust">
+    <div class="kicker">Microsoft Trust</div>
+    <h1 class="title">Sovereignty & AI Governance</h1>
+    <div class="grid">
+      <div class="card tool">
+        <h3>Digital Sovereignty Brief</h3>
+        <input id="aiUse" placeholder="Scenario (e.g., EU Banking)" style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="MS.genSovereignty()">Generate</button></div>
+        <div class="output" id="msSov"></div>
+      </div>
+      <div class="card tool">
+        <h3>Trust Documentation Pack</h3>
+        <div class="cta"><button class="btn filled" onclick="MS.genTrustPack()">Generate</button></div>
+        <div class="output" id="msPack"></div>
+      </div>
+      <div class="card tool">
+        <h3>AI Control Checklist</h3>
+        <div class="cta"><button class="btn filled" onclick="MS.genAICheck()">Generate</button></div>
+        <div class="output" id="msAICheck"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="wrapper section anchor" id="studio">
+    <div class="kicker">Athenia Studio</div>
+    <h1 class="title">Text → Poster • Blog • Sales Copy</h1>
+    <div class="grid">
+      <div class="card tool">
+        <h3>Poster Generator</h3>
+        <input id="blogTopic" placeholder="Poster title..." style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="Studio.drawPoster()">Draw Poster</button></div>
+        <canvas id="poster" style="width:100%"></canvas>
+      </div>
+      <div class="card tool">
+        <h3>Blog Assistant</h3>
+        <input id="ttsText" placeholder="Topic..." style="width:100%;padding:10px;border-radius:10px;border:1px solid #ddd">
+        <div class="cta"><button class="btn filled" onclick="Studio.blog()">Outline</button></div>
+        <div class="output" id="studioBlog"></div>
+      </div>
+      <div class="card tool">
+        <h3>Sales Copy</h3>
+        <textarea id="msgSample2" placeholder="Product notes..." style="width:100%;min-height:100px;border-radius:10px;border:1px solid #ddd"></textarea>
+        <div class="cta"><button class="btn filled" onclick="Studio.copy()">Write Copy</button></div>
+        <div class="output" id="studioCopy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL TRACKER -->
+  <section class="wrapper section anchor" id="email">
+    <div class="kicker">Athenia Studio</div>
+    <h1 class="title">Client Email Tracker & Contact Creator</h1>
+    <p class="sub">Keep per‑client email copies and contacts, then send any thread directly into the tools above. Runs entirely in your browser (localStorage).</p>
+
+    <div class="et-toolbar">
+      <input id="clientName" placeholder="New client (e.g., Contoso Bank)">
+      <button class="btn" onclick="ET.addClient()">Add Client</button>
+      <button class="btn" onclick="ET.exportEmailsCSV()">Export Emails CSV</button>
+      <button class="btn" onclick="ET.exportContactsCSV()">Export Contacts CSV</button>
+    </div>
+
+    <div class="et-layout">
+      <aside class="et-side et-card">
+        <h3 style="margin-top:0">Clients</h3>
+        <div id="clientList"></div>
+        <hr class="hr">
+        <h3>Contacts</h3>
+        <div class="et-toolbar">
+          <input id="ctName" placeholder="Name">
+          <input id="ctRole" placeholder="Role">
+          <input id="ctEmail" placeholder="Email">
+          <label style="font-size:.85rem"><input type="checkbox" id="ctConsentM"> Marketing</label>
+          <label style="font-size:.85rem"><input type="checkbox" id="ctConsentP"> Processing</label>
+          <button class="btn" onclick="ET.addContact()">Add</button>
+        </div>
+        <div id="contactList"></div>
+      </aside>
+
+      <section class="et-list et-card">
+        <h3 style="margin-top:0">Emails</h3>
+        <div class="et-toolbar">
+          <input id="emSubject" placeholder="Subject">
+          <input id="emFrom" placeholder="From">
+          <input id="emTo" placeholder="To">
+          <input id="emDate" placeholder="Date (YYYY-MM-DD)">
+          <button class="btn" onclick="ET.addEmail()">Add Email</button>
+        </div>
+        <textarea id="emBody" placeholder="Email body..." style="width:100%;min-height:120px;border:1px solid rgba(0,0,0,.1);border-radius:12px;padding:10px"></textarea>
+        <div id="emailList" style="margin-top:10px"></div>
+      </section>
+
+      <section class="et-preview et-card">
+        <h3 style="margin-top:0">Preview</h3>
+        <div id="previewMeta" class="small"></div>
+        <pre id="previewBody"></pre>
+        <div class="cta" style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" data-open="#athenax">Open in AthenaX</a>
+          <a class="btn" data-open="#evoke">Open in Evoke</a>
+          <a class="btn" data-open="#mstrust">Open in Microsoft Trust</a>
+          <a class="btn" data-open="#studio">Open in Studio</a>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrapper small">© Athenia Global Holdings</div>
+</footer>
+
+<script>
+/* ====== One-File App Helpers ====== */
+(function(){
+  // Smooth scroll + section opener
+  function openSection(sel){ const el=document.querySelector(sel); if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); } }
+  document.addEventListener('click', (e)=>{
+    const link = e.target.closest('[data-open]');
+    if(link){ e.preventDefault(); openSection(link.getAttribute('data-open')); }
+  });
+
+  // Scenario seeding: put a useful seed into first found input/textarea in the target section
+  document.addEventListener('click',(e)=>{
+    const btn = e.target.closest('[data-seed]');
+    if(!btn) return;
+    const seed = btn.getAttribute('data-seed');
+    const target = btn.getAttribute('data-open') || '#athenax';
+    const section = document.querySelector(target);
+    if(!section) return;
+    const field = section.querySelector('textarea, input');
+    if(field && !field.value) field.value = seed;
+    openSection(target);
+  });
+})();
+
+/* ====== EVOKE (inline stubs) ====== */
+window.EV = {
+  genArc(){ const t=document.getElementById('repTopic'); const out=document.getElementById('evArc'); out.textContent=(t?.value||'Narrative')+'\n— Core angle: responsible, inclusive, evidence-led.\n— Proof: case study, benchmarks, standards draft.\n— Next: stakeholder roundtable + executive op-ed.'; },
+  genReputation(){ const s=document.getElementById('msgSample'); const out=document.getElementById('evRep'); out.textContent='Tone score: 78/100.\nImprovements:\\n• Lead with user impact.\\n• Add independent metric.\\n• Clarify risk mitigations.\\n\\nSample edit:\\n'+(s?.value||'Your message')+'\\n→ Adds outcome, removes hype.'; },
+  genPlan(){ const out=document.getElementById('evPlan'); out.textContent='30‑Day Plan:\\n1) Map stakeholders\\n2) Draft narrative pack\\n3) Publish case study\\n4) Pitch 3 outlets'; },
+  genHarmony(){ const out=document.getElementById('evHarmony'); out.textContent='Harmony Index: 0.82\\nSignals: ethical, inclusive, factual\\nRisks: ambiguity\\nAction: add metrics + governance links'; }
+};
+
+/* ====== MS TRUST (inline stubs) ====== */
+window.MS = {
+  genSovereignty(){ const t=document.getElementById('aiUse'); const out=document.getElementById('msSov'); out.textContent='Sovereignty Brief — '+(t?.value||'EU Banking')+'\\n• Storage: in‑region (EU)\\n• Access: lawful controls\\n• Keys: local HSM\\n• Validation: quarterly\\n• DPIA: required'; },
+  genTrustPack(){ const out=document.getElementById('msPack'); out.textContent='Trust Documentation Pack:\\n• Data map\\n• Residency statement\\n• Access policy\\n• Audit checklist\\n• Incident plan'; },
+  genAICheck(){ const out=document.getElementById('msAICheck'); out.textContent='AI Control Checklist:\\n• Guardrails\\n• HITL thresholds\\n• Audit hooks\\n• Rollback procedure'; }
+};
+
+/* ====== STUDIO (inline stubs) ====== */
+window.Studio = {
+  drawPoster(){
+    const c=document.getElementById('poster'); if(!c) return;
+    const ctx=c.getContext('2d'); const w=c.width=c.offsetWidth; const h=c.height=220;
+    const g=ctx.createLinearGradient(0,0,w,h); g.addColorStop(0,'#E4A0B7'); g.addColorStop(1,'#7B6CF6');
+    ctx.fillStyle=g; ctx.fillRect(0,0,w,h); ctx.fillStyle='#fff'; ctx.font='700 22px Montserrat, sans-serif';
+    const txt=(document.getElementById('blogTopic')?.value)||'Athenia — Luxury Minimal';
+    ctx.fillText(txt, 18, 120);
+  },
+  blog(){ const t=document.getElementById('blogTopic'); const out=document.getElementById('studioBlog'); out.textContent='Outline for: '+(t?.value||'Launch Post')+'\\n• Problem → Solution\\n• Features → Scenarios\\n• CTA → Pricing'; },
+  copy(){ const s=document.getElementById('msgSample2'); const out=document.getElementById('studioCopy'); out.textContent='Headline: Build with Feminine Intelligence\\nSubhead: Deploy governance‑ready demos in minutes.\\nCTA: Start with scenarios.'; }
+};
+
+/* ====== EMAIL TRACKER (localStorage mini) ====== */
+const ET = (()=>{
+  const KEY='athenia_et_store_onefile_v1';
+  let store={clients:[],contacts:[],emails:[],currentClient:null,selectedEmailId:null};
+  const uuid = ()=>'xxxxxxxx'.replace(/x/g,()=>((Math.random()*36)|0).toString(36));
+  const esc = s=>(s||'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+  function load(){ try{Object.assign(store, store, JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(_){} render(); }
+  function save(){ localStorage.setItem(KEY, JSON.stringify(store)); }
+
+  function current(){ return store.clients.find(c=>c.id===store.currentClient)||null; }
+
+  function addClient(){
+    const el=document.getElementById('clientName'); const name=(el?.value||'').trim(); if(!name) return;
+    const id=uuid(); store.clients.push({id,name}); store.currentClient=id; el.value=''; save(); render();
+  }
+  function addContact(){
+    const c=current(); if(!c) return alert('Create/select a client first.');
+    const n=document.getElementById('ctName').value||'';
+    const r=document.getElementById('ctRole').value||'';
+    const e=document.getElementById('ctEmail').value||'';
+    const m=document.getElementById('ctConsentM').checked;
+    const p=document.getElementById('ctConsentP').checked;
+    store.contacts.push({id:uuid(),client_id:c.id,name:n,role:r,email:e,consent:{marketing:m,processing:p}});
+    ['ctName','ctRole','ctEmail'].forEach(i=>document.getElementById(i).value=''); document.getElementById('ctConsentM').checked=false; document.getElementById('ctConsentP').checked=false;
+    save(); render();
+  }
+  function addEmail(){
+    const c=current(); if(!c) return alert('Create/select a client first.');
+    const s=document.getElementById('emSubject').value||'';
+    const f=document.getElementById('emFrom').value||'';
+    const to=document.getElementById('emTo').value||'';
+    const d=document.getElementById('emDate').value||'';
+    const b=document.getElementById('emBody').value||'';
+    const tk=(s||'').toLowerCase().replace(/^(re:|fw:)\s*/i,'').slice(0,120)+'|'+(f.split('@')[0]||'');
+    store.emails.push({id:uuid(),client_id:c.id,subject:s,from:f,to:to.split(/[;,]\s*/).filter(Boolean),date:d,body:b,thread_key:tk});
+    ['emSubject','emFrom','emTo','emDate','emBody'].forEach(i=>document.getElementById(i).value='');
+    save(); render();
+  }
+  function openEmail(id){
+    store.selectedEmailId=id; save();
+    const e=store.emails.find(x=>x.id===id); if(!e) return;
+    document.getElementById('previewMeta').innerHTML=`<strong>${esc(e.subject||'(no subject)')}</strong><br><span class="small">${esc(e.from||'')} → ${esc((e.to||[]).join(', '))} · ${esc(e.date||'')}</span>`;
+    document.getElementById('previewBody').textContent=e.body||'';
+  }
+  function exportCSV(name, rows){
+    const csv = rows.map(r=>r.map(c=>`"${String(c||'').replace(/"/g,'""')}"`).join(',')).join('\n');
+    const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'})); a.download=name; a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  }
+  function exportEmailsCSV(){
+    const c=current(); if(!c) return alert('Select a client first.');
+    const list=store.emails.filter(e=>e.client_id===c.id);
+    exportCSV('emails.csv', [['client','subject','from','to','date','body','labels','thread_key']].concat(list.map(e=>[c.name,e.subject,e.from,(e.to||[]).join('; '),e.date,e.body,'',e.thread_key])));
+  }
+  function exportContactsCSV(){
+    const c=current(); if(!c) return alert('Select a client first.');
+    const list=store.contacts.filter(x=>x.client_id===c.id);
+    exportCSV('contacts.csv', [['client','name','role','email','consent_marketing','consent_processing','tags']].concat(list.map(p=>[c.name,p.name,p.role,p.email,p.consent?.marketing?'1':'0',p.consent?.processing?'1':'0',''])));
+  }
+
+  function render(){
+    // clients
+    const cl=document.getElementById('clientList');
+    cl.innerHTML = store.clients.map(c=>`<div class="client"><a href="#" onclick="ET.select('${c.id}');return false" ${c.id===store.currentClient?'style="font-weight:700"':''}>${esc(c.name)}</a><a href="#" onclick="ET.remove('${c.id}');return false" title="Delete">×</a></div>`).join('') || '<div class="small">No clients yet.</div>';
+    // contacts
+    const c=current(); const con=document.getElementById('contactList');
+    if(!c){ con.innerHTML='<div class="small">Select a client.</div>'; } else {
+      const list=store.contacts.filter(x=>x.client_id===c.id);
+      con.innerHTML=list.map(p=>`<div class="client"><div><strong>${esc(p.name||'')}</strong><br><span class="small">${esc(p.role||'')} — ${esc(p.email||'')}</span></div><span class="small">${p.consent?.marketing?'M':''}${p.consent?.processing?' P':''}</span></div>`).join('') || '<div class="small">No contacts yet.</div>';
+    }
+    // emails
+    const el=document.getElementById('emailList');
+    if(!c){ el.innerHTML='<div class="small">Select a client.</div>'; } else {
+      const list=store.emails.filter(e=>e.client_id===c.id).sort((a,b)=>(a.date||'').localeCompare(b.date||''));
+      el.innerHTML=list.map(e=>`<div class="email" onclick="ET.open('${e.id}')"><strong>${esc(e.subject||'(no subject)')}</strong><br><span class="small">${esc(e.from||'')} → ${esc((e.to||[]).join(', '))} · ${esc(e.date||'')}</span></div>`).join('') || '<div class="small">No emails yet.</div>';
+    }
+    // clear preview
+    document.getElementById('previewMeta').innerHTML='';
+    document.getElementById('previewBody').textContent='';
+  }
+
+  function select(id){ store.currentClient=id; save(); render(); }
+  function remove(id){
+    if(!confirm('Remove client and related data?')) return;
+    store.clients=store.clients.filter(c=>c.id!==id);
+    store.contacts=store.contacts.filter(x=>x.client_id!==id);
+    store.emails=store.emails.filter(x=>x.client_id!==id);
+    if(store.currentClient===id) store.currentClient=null;
+    save(); render();
+  }
+
+  window.addEventListener('DOMContentLoaded', load);
+  return {addClient,addContact,addEmail,open:openEmail,exportEmailsCSV,exportContactsCSV,select,remove};
+})();
+</script>
+
+</body>
+</html>
